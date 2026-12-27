@@ -1,0 +1,21 @@
+# Keil MDK build output (OutputDirectory = MDK-ARM/G431\)
+固件/*/MDK-ARM/G431/
+
+# Keil GUI state - carries Windows usernames, churns every IDE action
+*.uvguix.*
+
+# Keil generated listings and build logs
+*.lst
+固件/*/MDK-ARM/build_log.txt
+固件/*/MDK-ARM/build_out.txt
+
+# VS Code / Keil-Assistant machine-local state:
+# c_cpp_properties.json hardcodes absolute include paths from the build
+# machine, uv4.log + .lock are transient
+固件/*/MDK-ARM/.vscode/
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
